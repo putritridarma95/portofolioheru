@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - CHAERUDDINURSYAM</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: #1976d2;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 22px;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links li a:hover,
+    .nav-links li a.active {
+      text-decoration: underline;
+    }
+
+    /* Section General */
+    section {
+      padding: 60px 40px;
+    }
+
+    /* About Section */
+    .header {
+      background: #2196f3;
+      color: white;
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .header img {
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .header-text h1 {
+      font-size: 36px;
+    }
+
+    .header-text p {
+      margin: 15px 0;
+      line-height: 1.5;
+    }
+
+    .btn {
+      background: white;
+      color: #1976d2;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #f0f0f0;
+    }
+
+    /* Projects Section */
+    .projects {
+      background: #fff;
+      text-align: center;
+    }
+
+    .projects h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #1976d2;
+    }
+
+    .project-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #f0f0f0;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+    }
+
+    /* Contact Section */
+    .contact {
+      background: #fdfdfd;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #1976d2;
+    }
+
+    .contact p {
+      margin-bottom: 20px;
+    }
+
+    .contact form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact input, .contact textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      width: 100%;
+    }
+
+    .contact button {
+      background: #1976d2;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      background: #125ca1;
+    }
+
+    /* CV Section */
+    .cv-section {
+      text-align: center;
+      background: #e3f2fd;
+    }
+
+    .cv-section h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #1976d2;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">CHAERUDDIN</div>
+    <ul class="nav-links">
+      <li><a href="#about" class="active">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#cv">CV</a></li>
+    </ul>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about" class="header">
+    <img src="HERU.jpg" alt="Profile">
+    <div class="header-text">
+      <h1>Hai, Nama saya <br> <span style="color:#fff; font-weight:bold;">CHAERUDIN</span></h1>
+      <p>
+        Nama saya Chaeruddinursyam, saya adalah seorang pelajar di SMKS PANGERAN WIJAYA KUSUMA. 
+        Saya memiliki pengalaman PKL sebagai teknisi di perusahaan TELKOM.
+      </p>
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+  </section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Silakan hubungi saya melalui form di bawah ini:</p>
+    <form>
+      <input type="text" placeholder="Nama" required>
+      <input type="email" placeholder="Email" required>
+      <textarea rows="5" placeholder="Pesan" required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <!-- CV Section -->
+  <section id="cv" class="cv-section">
+    <h2>Download My CV</h2>
+    <p>Silakan unduh CV saya untuk mengetahui lebih detail pengalaman dan keterampilan saya.</p>
+    <a href="HERU copy.jpg" class="btn" download>📄 Download CV</a>
+  </section>
+
+  <script>
+    // Navbar Active State
+    const navLinks = document.querySelectorAll('.nav-links li a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
